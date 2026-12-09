@@ -30,10 +30,17 @@ user_rank = json.loads('[]')
 users = get_users()
 save_json('users', users['users']);
 
-i = 1
+i = 0
 for item1 in users['users']:
     user = item1['userId']
-    print(f'#{i} {user}')
+    layout = item1['hardware']['layoutFamily']
+    keyboard = item1['hardware']['keyboard']
+    i += 1
+
+    if layout.lower() == "qwerty" or len(layout) == 0:
+        continue
+    print(f'#{i} {user} {layout} {keyboard}')
+
     user_rank.append(user)
     user_quote = get_quotes(user)
     user_quotes[user] = []
@@ -46,7 +53,6 @@ for item1 in users['users']:
             quotes[quote['quoteId']] = quote
 
         user_quotes[user].append(item)
-    i += 1
 
 save_json('user_rank', user_rank)
 save_json('user_quotes', user_quotes)
