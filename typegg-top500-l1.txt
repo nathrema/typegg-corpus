@@ -2,339 +2,503 @@
 This list was created by compiling every English ranked quote completed by players in the top 1000 globally.
 PP was calculated using the median of PP earned.
 
-#1 | ltatttw_0727 | 809 pp | 10 users | 81 words | The Good Earth
-#2 | shalrlt_0126 | 760 pp | 10 users | 154 words | Words of Radiance
-#3 | stfwapo_4945 | 739 pp | 13 users | 81 words | The Bible (NKJV)
-#4 | ywftatc_1556 | 738 pp | 10 users | 126 words | Being Teen-Agers
-#5 | wsgotsw_2490 | 734 pp | 10 users | 132 words | Dubliners
-#6 | iwhpsti_4116 | 731 pp | 14 users | 101 words | Capable of Love
-#7 | ihadtod_8715 | 726 pp | 14 users | 197 words | I Have a Dream
-#8 | ifatoah_6474 | 724 pp | 10 users | 138 words | Dracula
-#9 | ibwwmdi_6855 | 718 pp | 12 users | 220 words | QUEEN LEECH
-#10 | dyefaiy_2458 | 708 pp | 10 users | 115 words | Divine Rivals
-#11 | hgtdmhw_8203 | 707 pp | 11 users | 32 words | The Catcher in the Rye
-#12 | hssbhat_3757 | 707 pp | 12 users | 97 words | Crime and Punishment
-#13 | easpitl_3423 | 704 pp | 11 users | 102 words | Horseradish: Bitter Truths You Can't Avoid
-#14 | anbtftc_5782 | 701 pp | 10 users | 215 words | Genshin Impact
-#15 | tmwnlta_9197 | 700 pp | 10 users | 180 words | Solipsist
-#16 | btsowbp_2181 | 699 pp | 10 users | 19 words | The Up-To-Date Sandwich Book: 400 Ways to Make a Sandwich
-#17 | wsstcss_5263 | 692 pp | 13 users | 43 words | War and Peace
-#18 | tettias_6283 | 692 pp | 14 users | 157 words | Ecclesiastes 3
-#19 | blhdsts_7448 | 691 pp | 10 users | 107 words | A Room With A View
-#20 | wybatmi_5372 | 690 pp | 14 users | 11 words | Pursuit of the Truth
-#21 | ywstisi_7691 | 686 pp | 13 users | 41 words | The Red and the Black
-#22 | iylftwt_3599 | 686 pp | 18 users | 112 words | How I Met Your Mother
-#23 | ytidkty_3033 | 685 pp | 10 users | 18 words | How I Met Your Mother
-#24 | syntkte_3474 | 684 pp | 11 users | 61 words | Yes, Prime Minister
-#25 | ntnpipt_3658 | 684 pp | 10 users | 47 words | Frozen
-#26 | iswidio_6740 | 683 pp | 16 users | 181 words | With Two Shorter Stories
-#27 | iaaicst_1899 | 682 pp | 11 users | 62 words | Near DT, MI
-#28 | twboihm_7414 | 681 pp | 10 users | 66 words | The Holy Bible
-#29 | teifwgi_6354 | 679 pp | 12 users | 325 words | Essentials of Classic Italian Cooking
-#30 | iacicba_2044 | 678 pp | 12 users | 270 words | Conics: Books I-IV (Green Lion Press)
-#31 | nhctsat_7596 | 678 pp | 12 users | 110 words | The Holy Bible
-#32 | tellbwd_9610 | 677 pp | 11 users | 291 words | Birds Every Child Should Know
-#33 | rrwlarr_5177 | 676 pp | 10 users | 20 words | English-Venglish Math-Bath
-#34 | dyktycs_6322 | 676 pp | 10 users | 63 words | Billy Summers
-#35 | imbtopo_0892 | 673 pp | 10 users | 123 words | As Good as It Gets
-#36 | lspthht_3463 | 672 pp | 11 users | 98 words | Alice in Wonderland
-#37 | srdystg_4759 | 669 pp | 10 users | 108 words | À Théodore de Banville (translated by William Aggeler)
-#38 | avhwftr_7222 | 669 pp | 13 users | 27 words | The Prophet
-#39 | tcdnkyn_1779 | 668 pp | 13 users | 323 words | Final Sentence
-#40 | whaieat_2429 | 668 pp | 10 users | 141 words | Frankenstein
-#41 | emoylil_3435 | 668 pp | 13 users | 69 words | Paper Towns
-#42 | hlfohbb_9410 | 668 pp | 19 users | 114 words | Harry Potter and the Goblet of Fire
-#43 | iitsasw_2581 | 668 pp | 12 users | 28 words | The Last Samurai
-#44 | atopiwa_4001 | 666 pp | 17 users | 181 words | The Adventures of Sherlock Holmes
-#45 | eytydfd_2577 | 666 pp | 14 users | 45 words | Destroy Everything You Touch
-#46 | ymtltwi_0907 | 666 pp | 15 users | 15 words | Life of Pi
-#47 | trmhoti_2252 | 665 pp | 11 users | 341 words | The Golden Bough
-#48 | tfpwtpm_0895 | 663 pp | 15 users | 26 words | The Catcher in the Rye
-#49 | ycdtwby_5929 | 662 pp | 11 users | 10 words | Civilization IV
-#50 | utpoywi_3801 | 661 pp | 11 users | 12 words | The Four Agreements: A Practical Guide to Personal Freedom
-#51 | twaowtr_8464 | 661 pp | 12 users | 44 words | The Wonderful Wizard of Oz
-#52 | wawaygw_6220 | 660 pp | 10 users | 10 words | War and Peace
-#53 | smtgntt_4661 | 659 pp | 29 users | 118 words | Emily Brontë
-#54 | hetsmot_7826 | 658 pp | 11 users | 8 words | War and Peace
-#55 | ypkeooo_9315 | 658 pp | 12 users | 73 words | Birds Every Child Should Know
-#56 | wamwayw_3193 | 658 pp | 13 users | 48 words | California
-#57 | twndfhn_5284 | 657 pp | 13 users | 74 words | Native Son
-#58 | ittapth_9957 | 656 pp | 11 users | 34 words | BoJack Horseman
-#59 | lmvlmhg_0180 | 656 pp | 10 users | 60 words | Infinite Jest
-#60 | satttma_4371 | 655 pp | 10 users | 133 words | Don Quixote
-#61 | btistim_4874 | 655 pp | 17 users | 186 words | I Have a Dream
-#62 | btmatgh_2932 | 654 pp | 25 users | 174 words | The Pale King
-#63 | tbwrtdf_9286 | 654 pp | 17 users | 292 words | Increasing Personal Efficiency
-#64 | hgttpwa_6311 | 653 pp | 11 users | 121 words | Billy Summers
-#65 | ymuttim_3816 | 652 pp | 13 users | 15 words | The Book Of Five Rings
-#66 | sktkskt_6338 | 650 pp | 15 users | 31 words | Honkai: Star Rail
-#67 | iwltsiw_9332 | 650 pp | 10 users | 51 words | Songs the Night Sings
-#68 | hfputca_3936 | 649 pp | 17 users | 121 words | The Invisible Life of Addie LaRue
-#69 | tmtimhg_0291 | 648 pp | 15 users | 89 words | Spinning Around
-#70 | ywrlttm_1096 | 648 pp | 10 users | 12 words | Crime and Punishment
-#71 | ldmtwth_1844 | 648 pp | 14 users | 47 words | Dubliners
-#72 | tatltal_0472 | 648 pp | 10 users | 9 words | Moby Dick; Or, The Whale
-#73 | aaiioit_3083 | 648 pp | 20 users | 161 words | Typewriting Behavior: Psychology Applied to Teaching and Learning Typewriting
-#74 | itioana_8842 | 648 pp | 10 users | 10 words | Crime and Punishment
-#75 | dmwtfsa_5046 | 644 pp | 29 users | 132 words | Song Against Sex
-#76 | istywtt_8556 | 643 pp | 15 users | 11 words | Moby Dick; Or, The Whale
-#77 | yhsehst_7094 | 642 pp | 30 users | 292 words | McClure's Magazine
-#78 | scthboy_0631 | 642 pp | 10 users | 11 words | The Catcher in the Rye
-#79 | hsbweob_7802 | 641 pp | 11 users | 76 words | Narrative of the Life of Frederick Douglass, an American Slave
-#80 | keegoat_4056 | 640 pp | 11 users | 94 words | Stargames: Stealing The Sun: Book 7
-#81 | iwfyatf_7243 | 639 pp | 16 users | 321 words | The Obscene Bird of Night
-#82 | tncutbt_5056 | 639 pp | 13 users | 10 words | Massimilla Doni
-#83 | ybimuof_1702 | 639 pp | 20 users | 63 words | Skeletal System
-#84 | htbteht_5618 | 637 pp | 17 users | 10 words | The Adventures of Ferdinand Count Fathom
-#85 | ycgwywo_4680 | 636 pp | 19 users | 11 words | Vienna
-#86 | dwststt_6268 | 635 pp | 15 users | 33 words | The Wonderful Wizard of Oz
-#87 | ehshssa_5684 | 634 pp | 10 users | 7 words | The Catcher in the Rye
-#88 | wwnctrw_9966 | 634 pp | 11 users | 185 words | Fallout
-#89 | castitl_5798 | 633 pp | 15 users | 133 words | The Time Machine
-#90 | atytaat_2279 | 633 pp | 11 users | 117 words | Eclipse
-#91 | ewpttbt_3840 | 632 pp | 10 users | 115 words | Sapiens: A Brief History of Humankind
-#92 | iwaltbs_1598 | 632 pp | 10 users | 26 words | War and Peace
-#93 | awtcbwb_5037 | 632 pp | 26 users | 177 words | Das Kapital
-#94 | iwyatwy_9615 | 630 pp | 10 users | 11 words | President's Forum 10/5
-#95 | itsfsot_4280 | 630 pp | 20 users | 8 words | Deadwood
-#96 | spiaias_8951 | 628 pp | 10 users | 38 words | The Declaration of the Rights of Man
-#97 | ikyltwt_8411 | 628 pp | 11 users | 41 words | Every Night
-#98 | twntatw_7766 | 627 pp | 20 users | 8 words | The Gulag Archipelago
-#99 | iwtato5_9175 | 627 pp | 16 users | 28 words | Cunk on Life
-#100 | btwtitl_6248 | 626 pp | 11 users | 31 words | The Bible (NLT)
-#101 | iwlyott_6517 | 626 pp | 14 users | 11 words | Cry Me A River
-#102 | tinpitt_9379 | 626 pp | 13 users | 14 words | The Book of Wisdom for Students
-#103 | twaateb_1418 | 626 pp | 26 users | 110 words | Impact
-#104 | efbkhff_5187 | 626 pp | 29 users | 177 words | Birds Every Child Should Know
-#105 | weyigot_6091 | 625 pp | 13 users | 72 words | Three Days of Happiness
-#106 | wtswiwt_7173 | 624 pp | 14 users | 193 words | Upside Down
-#107 | ymbtcyw_5187 | 624 pp | 15 users | 11 words | The Quote Verifier: Who Said What, Where, and When
-#108 | oatvnsi_8545 | 624 pp | 15 users | 156 words | Minnesota Medicine, Volume 63
-#109 | itnatlt_8943 | 623 pp | 34 users | 159 words | Lonesome Dove: Dead Man's Walk
-#110 | inmttta_0584 | 623 pp | 17 users | 13 words | Pitch Perfect: How to Say It Right the First Time, Every Time
-#111 | tmtyrtm_7979 | 623 pp | 22 users | 10 words | I Can Read with My Eyes Shut!
-#112 | ystwnit_5592 | 622 pp | 13 users | 11 words | Dancing With Our Hands Tied
-#113 | tdktwkt_2868 | 622 pp | 31 users | 10 words | TDK + this
-#114 | twwhhit_9336 | 622 pp | 13 users | 67 words | Cookery and Dining in Imperial Rome (translated by Joseph Dommers Vehling)
-#115 | iwbnths_3322 | 621 pp | 11 users | 42 words | YOU
-#116 | ymwatfh_4928 | 621 pp | 28 users | 201 words | The Legend of Zelda: Majora's Mask
-#117 | wybmwyk_2611 | 621 pp | 12 users | 10 words | Love Galore
-#118 | ikyltwt_8198 | 620 pp | 12 users | 83 words | Every Night
-#119 | cupmpsa_5954 | 620 pp | 11 users | 42 words | Special Paper: Adakite-Like Rocks: Their Diverse Origins and Questionable Role in Metallogenesis
-#120 | itwsnct_7753 | 619 pp | 21 users | 10 words | Black Beauty
-#121 | tnihmtw_6324 | 619 pp | 11 users | 9 words | Gorgeous
-#122 | itttira_3900 | 619 pp | 10 users | 20 words | Every Night
-#123 | atbaayh_9263 | 619 pp | 13 users | 11 words | White Collar
-#124 | hhwutef_4101 | 618 pp | 11 users | 187 words | Scourge of the Offspring
-#125 | afiisot_9149 | 618 pp | 24 users | 177 words | Practical Electronics for Inventors, 3rd Edition
-#126 | ychtmyt_0861 | 618 pp | 11 users | 10 words | I Heard It Through the Grapevine
-#127 | twavfha_9445 | 617 pp | 10 users | 11 words | Black Beauty
-#128 | tatycca_4988 | 617 pp | 15 users | 9 words | Shift: Managing Your Emotions - So They Don't Manage You
-#129 | iyttyag_7441 | 616 pp | 14 users | 13 words | What it Takes to Make More Money than Your Parents
-#130 | otarwhs_0144 | 616 pp | 25 users | 113 words | Peach Blossom Spring
-#131 | oacwmit_5529 | 616 pp | 12 users | 343 words | Through the Fire and Flames
-#132 | tbstwfa_9620 | 615 pp | 13 users | 84 words | The Story's Next Page
-#133 | ychsydl_5405 | 614 pp | 13 users | 9 words | Second hand embarrassment
-#134 | icrhmiw_5062 | 614 pp | 23 users | 103 words | The Things They Carried
-#135 | aibntta_6207 | 614 pp | 31 users | 83 words | The Trial
-#136 | irbsttm_2302 | 612 pp | 12 users | 66 words | F1
-#137 | tosqbth_2344 | 612 pp | 14 users | 28 words | Ulysses
-#138 | tmthltm_5417 | 611 pp | 10 users | 12 words | Easy Quotes For Speedy Typists
-#139 | wmawmhw_9581 | 611 pp | 15 users | 38 words | Illegal
-#140 | tticcat_3559 | 611 pp | 10 users | 10 words | Jungle
-#141 | sbpaisb_8600 | 611 pp | 27 users | 113 words | Furthest Thing
-#142 | igagwka_8465 | 610 pp | 12 users | 12 words | The Big Lebowski
-#143 | ydwylay_5458 | 609 pp | 12 users | 11 words | You Fuckin' Did It
-#144 | shnohfm_2615 | 609 pp | 14 users | 166 words | Wise Blood
-#145 | isitltb_6267 | 608 pp | 15 users | 11 words | Number One
-#146 | weotcnc_3103 | 608 pp | 10 users | 8 words | War and Peace
-#147 | mlbloit_7600 | 607 pp | 23 users | 182 words | Ooh Ahh (My Life Be Like) [feat. Tobymac]
-#148 | sipyiab_0174 | 607 pp | 17 users | 218 words | Teach The Short Words First
-#149 | synfmtt_4154 | 604 pp | 10 users | 52 words | When You Reach Me
-#150 | stuaoty_9061 | 604 pp | 12 users | 37 words | Crime and Punishment
-#151 | itomdgo_8437 | 603 pp | 32 users | 62 words | Bleak House
-#152 | wiawytn_6523 | 603 pp | 10 users | 10 words | Rather Be
-#153 | ianbttt_2602 | 602 pp | 12 users | 10 words | Somebody's Luggage
-#154 | hcnihhc_6164 | 602 pp | 10 users | 10 words | War and Peace
-#155 | pybadte_6558 | 602 pp | 19 users | 25 words | Bed Wars
-#156 | ahibett_9642 | 602 pp | 10 users | 197 words | Manifesto of the Communist Party / The Community Manifesto
-#157 | tswimpa_3800 | 602 pp | 14 users | 51 words | Teach The Short Words First
-#158 | taafyia_6558 | 602 pp | 12 users | 230 words | Interior Chinatown
-#159 | lmpfiyd_7791 | 602 pp | 11 users | 18 words | Ferris Bueller's Day Off
-#160 | wwdycdh_2984 | 602 pp | 14 users | 10 words | The IT Crowd
-#161 | btwiiut_9995 | 602 pp | 25 users | 123 words | Ethics
-#162 | ylimlys_3581 | 601 pp | 17 users | 56 words | Master of the Month: May 2011
-#163 | im1tecw_6475 | 601 pp | 11 users | 246 words | The History of the Fabian Society
-#164 | iwyasbj_7485 | 600 pp | 14 users | 73 words | Visions of China
-#165 | iwlutbt_8016 | 600 pp | 20 users | 153 words | A Confession
-#166 | iwnuttw_3982 | 599 pp | 11 users | 11 words | The Amazing Interlude
-#167 | tdtkhfh_8346 | 598 pp | 15 users | 283 words | Geography and Plays
-#168 | shnltwi_4987 | 598 pp | 10 users | 124 words | Peter Pan
-#169 | aywhtwn_9972 | 598 pp | 12 users | 11 words | Crazy
-#170 | tialiye_7545 | 598 pp | 10 users | 10 words | There Is A Light That Never Goes Out (Take 1)
-#171 | twtlnhs_4791 | 598 pp | 12 users | 10 words | Moby Dick; Or, The Whale
-#172 | hidibti_6313 | 597 pp | 10 users | 66 words | ANIMAL WELL
-#173 | btdnrmi_5978 | 597 pp | 13 users | 10 words | Shavings
-#174 | odtnwbo_0616 | 597 pp | 17 users | 13 words | This Earth of Mankind
-#175 | vivahvv_6661 | 597 pp | 11 users | 125 words | V for Vendetta
-#176 | totgytd_1905 | 596 pp | 30 users | 72 words | Thriller
-#177 | tsamtsw_8805 | 596 pp | 30 users | 109 words | League of Legends: Realms of Runeterra
-#178 | lcgpcat_5581 | 596 pp | 11 users | 101 words | Digital Heretic (The Game Is Life Book 2)
-#179 | tdyptsi_0635 | 595 pp | 11 users | 13 words | A Verse a Day for the Anxious Soul
-#180 | fvsdstb_0415 | 595 pp | 28 users | 45 words | The Up-To-Date Sandwich Book: 400 Ways to Make a Sandwich
-#181 | aykwtsm_4711 | 593 pp | 10 users | 23 words | Duvet
-#182 | tddwthd_9896 | 592 pp | 10 users | 256 words | Ultimate Typing Championship 2020
-#183 | iobtyhl_9364 | 592 pp | 10 users | 9 words | Crime and Punishment
-#184 | tcdafaf_3062 | 592 pp | 11 users | 164 words | Alice in Wonderland
-#185 | icgbtnu_6669 | 591 pp | 36 users | 57 words | Misheard Lyrics
-#186 | whtltlw_2392 | 591 pp | 24 users | 11 words | My Heart Cries For You
-#187 | icgymtt_6205 | 591 pp | 18 users | 11 words | Is It a Crime
-#188 | attowic_2043 | 590 pp | 10 users | 10 words | Careful What You Wish For
-#189 | gwpeiiw_6777 | 590 pp | 35 users | 32 words | Oathbringer
-#190 | tdkowbt_7225 | 589 pp | 19 users | 9 words | The Wire
-#191 | yammaay_6135 | 588 pp | 11 users | 12 words | The Secret Garden
-#192 | thbwamf_2827 | 588 pp | 15 users | 10 words | This Earth of Mankind
-#193 | aieiydf_3969 | 588 pp | 17 users | 9 words | The Amazing World of Gumball
-#194 | intkyha_6169 | 588 pp | 10 users | 10 words | For You
-#195 | pywattt_7294 | 588 pp | 12 users | 10 words | Set Adrift On Memory Bliss
-#196 | tmttpat_8808 | 587 pp | 12 users | 10 words | Connection
-#197 | ummsrtc_6457 | 587 pp | 11 users | 74 words | Foods and Their Adulteration
-#198 | tithwtl_7310 | 586 pp | 13 users | 9 words | Moby Dick; Or, The Whale
-#199 | swthohw_2656 | 585 pp | 41 users | 34 words | Pride and Prejudice
-#200 | tisayty_1244 | 583 pp | 30 users | 8 words | Revolver
-#201 | wybatmi_5776 | 583 pp | 13 users | 34 words | Pursuit of the Truth
-#202 | idwtbto_2519 | 583 pp | 21 users | 129 words | Instant Crush
-#203 | idnwasu_2477 | 583 pp | 16 users | 71 words | Narrative of the Life of Frederick Douglass, an American Slave
-#204 | iknitwt_5604 | 583 pp | 12 users | 13 words | Word Study That Sticks: Best Practices
-#205 | silybte_0396 | 583 pp | 10 users | 13 words | The Alchemist
-#206 | inlilfa_8029 | 582 pp | 11 users | 11 words | Rascal Does Not Dream of Bunny Girl Senpai
-#207 | stlpwnf_5353 | 581 pp | 12 users | 82 words | The Little Prince
-#208 | tshitsi_7652 | 581 pp | 13 users | 13 words | The Hitchhiker's Guide to the Galaxy
-#209 | ssfykyo_0952 | 581 pp | 11 users | 130 words | Smile Like You Mean It
-#210 | yhtpthy_8907 | 581 pp | 22 users | 13 words | Meditations to Heal Your Life
-#211 | iyrwtbs_3060 | 581 pp | 20 users | 25 words | One Punch Man
-#212 | tcapwyj_5604 | 580 pp | 18 users | 75 words | Incubus Dreams
-#213 | igtwhba_2977 | 577 pp | 44 users | 38 words | Middle School: Dog's Best Friend
-#214 | ychmiyw_4400 | 577 pp | 11 users | 11 words | Ferdinand
-#215 | wgoctbm_0311 | 576 pp | 33 users | 63 words | Face to Face
-#216 | rgafasa_3970 | 576 pp | 26 users | 84 words | A Revolta de Atlas
-#217 | ybwdkwr_4671 | 576 pp | 13 users | 10 words | A Tale of Two Cities
-#218 | icatfaf_8348 | 576 pp | 12 users | 9 words | War and Peace
-#219 | syssdst_9831 | 576 pp | 15 users | 30 words | Girl Saves Boy
-#220 | whsctbg_8532 | 575 pp | 40 users | 28 words | The Holy Bible
-#221 | tuhotga_4337 | 574 pp | 26 users | 123 words | ULTRAKILL
-#222 | acaloas_3757 | 573 pp | 20 users | 78 words | The Call of the Wild
-#223 | icmhlla_6727 | 573 pp | 11 users | 23 words | TypingZone Quote
-#224 | fattydf_1009 | 572 pp | 10 users | 20 words | V for Vendetta
-#225 | tcbsiyl_4595 | 572 pp | 11 users | 9 words | Still Got Time (feat. PARTYNEXTDOOR)
-#226 | detawro_6132 | 572 pp | 34 users | 66 words | Untouched
-#227 | twtimlw_2021 | 571 pp | 31 users | 70 words | The Things They Carried
-#228 | bsiwhyt_7055 | 571 pp | 20 users | 9 words | Holy Ground
-#229 | istmyly_7511 | 570 pp | 21 users | 38 words | Candle In The Wind
-#230 | abftgay_1838 | 570 pp | 11 users | 10 words | Tempest
-#231 | bttymay_7798 | 569 pp | 11 users | 21 words | The Three-Body Problem
-#232 | bafnbie_5490 | 569 pp | 30 users | 38 words | The Bible (NKJV)
-#233 | wialewf_4612 | 569 pp | 29 users | 32 words | Social Democracy: An Alternate History
-#234 | ycrmiwa_9643 | 568 pp | 32 users | 35 words | The Shining
-#235 | swtlatb_7623 | 568 pp | 19 users | 50 words | Bit & Spur, vol. 8, no. 9
-#236 | hwpggyd_3976 | 567 pp | 11 users | 21 words | Martin & Gina
-#237 | rwywyys_3914 | 567 pp | 26 users | 208 words | Shine On You Crazy Diamond
-#238 | 3swwmid_8603 | 566 pp | 26 users | 94 words | Dracula
-#239 | whmycts_2130 | 566 pp | 17 users | 52 words | The Simpsons
-#240 | tmyktmy_6525 | 565 pp | 22 users | 10 words | The New Rules of Cheese
-#241 | tkwyaym_1846 | 565 pp | 24 users | 12 words | Easy Quotes For Speedy Typists
-#242 | iwatmwm_7999 | 565 pp | 15 users | 11 words | It's Over When It's Over
-#243 | wwtltyr_4636 | 565 pp | 11 users | 11 words | Dark City
-#244 | eagwitc_6494 | 564 pp | 26 users | 99 words | Eiko
-#245 | trlogdc_5060 | 564 pp | 12 users | 285 words | Differentially Coexpressed Disease Gene Identification Based on Gene Coexpression Network
-#246 | ttthcfy_4187 | 563 pp | 12 users | 11 words | 1984
-#247 | whdmwoy_0992 | 563 pp | 12 users | 11 words | The Odyssey (translated by Samuel Butler)
-#248 | ynwytya_5817 | 563 pp | 11 users | 12 words | The Heart of a Champion
-#249 | oaicima_4574 | 562 pp | 28 users | 77 words | Tornado, A Report: Edmonton and Strathcona County, July 31st 1987
-#250 | tamttiw_0659 | 561 pp | 20 users | 16 words | Wonderwall
-#251 | idkwiit_6005 | 560 pp | 13 users | 11 words | I Only Want to Be with You
-#252 | lcadbsi_2555 | 560 pp | 25 users | 118 words | Alison
-#253 | btmntwb_1320 | 559 pp | 12 users | 11 words | Crime and Punishment
-#254 | yssmcbt_2797 | 559 pp | 32 users | 28 words | Nervous Young Inhumans
-#255 | oihsdim_7582 | 558 pp | 11 users | 63 words | Lovely
-#256 | iwitsta_1980 | 558 pp | 16 users | 23 words | Fifty Words for Rain
-#257 | tbitfar_7628 | 558 pp | 10 users | 17 words | Red vs. Blue
-#258 | ihnlith_5192 | 558 pp | 17 users | 10 words | Black Beauty
-#259 | acdwyti_4163 | 557 pp | 37 users | 38 words | Practice of Computing Using Python
-#260 | whhthft_4866 | 555 pp | 10 users | 11 words | Crime and Punishment
-#261 | aaytaay_5787 | 555 pp | 11 users | 14 words | Breathe (In the Air)
-#262 | tgmseit_1401 | 553 pp | 23 users | 205 words | Final Sentence
-#263 | whdnmwt_7011 | 553 pp | 12 users | 124 words | The Metamorphoses of Commedia Dell’Arte. Whatever Happened to Harlequin?
-#264 | wwthtlp_1671 | 553 pp | 11 users | 9 words | Hunter x Hunter
-#265 | atinaat_3885 | 552 pp | 17 users | 13 words | Eclipse
-#266 | dyektym_7479 | 552 pp | 24 users | 29 words | Wind Beneath My Wings
-#267 | atmtylm_1265 | 551 pp | 27 users | 11 words | Swear It Again
-#268 | tpwihnp_0792 | 551 pp | 12 users | 14 words | 5,001 Wisdom Quotations of Mike Murdock
-#269 | wydhydn_5110 | 550 pp | 11 users | 26 words | Beautiful Day
-#270 | iwtshll_8222 | 550 pp | 10 users | 10 words | The Secret Garden
-#271 | edwhadw_1955 | 549 pp | 23 users | 109 words | Ender's Game
-#272 | tiiacir_7964 | 549 pp | 19 users | 13 words | Typewriting Behavior: Psychology Applied to Teaching and Learning Typewriting
-#273 | twttgbt_6424 | 549 pp | 11 users | 9 words | One of Ours
-#274 | piykyai_3408 | 549 pp | 19 users | 11 words | The Man in the High Castle
-#275 | yctoaom_0433 | 548 pp | 18 users | 74 words | Take It Or Leave It
-#276 | twaosui_3020 | 547 pp | 35 users | 54 words | Shadow Slave
-#277 | skthdhb_0707 | 546 pp | 10 users | 19 words | The Scarlet Letter
-#278 | alwhioo_8226 | 545 pp | 28 users | 72 words | The Illest Villains
-#279 | mibasoa_2652 | 544 pp | 25 users | 78 words | Cookery and Dining in Imperial Rome (translated by Joseph Dommers Vehling)
-#280 | ahtuohl_6147 | 541 pp | 10 users | 11 words | Yellow Submarine
-#281 | ianaykt_6773 | 540 pp | 11 users | 13 words | Colonel Chabert
-#282 | htbattf_1114 | 540 pp | 12 users | 16 words | The Fellowship of the Ring
-#283 | lsttrcl_0844 | 540 pp | 12 users | 32 words | Dark Souls III
-#284 | tcatfts_5207 | 537 pp | 11 users | 152 words | Cars
-#285 | blitqal_3283 | 536 pp | 17 users | 9 words | Love Is The Way
-#286 | wsicoct_8289 | 536 pp | 11 users | 35 words | Horseradish: Bitter Truths You Can't Avoid
-#287 | onwamti_9606 | 535 pp | 25 users | 46 words | The Venture Bros.
-#288 | ywhllml_3517 | 532 pp | 18 users | 8 words | I Gotta Win
-#289 | ihhwttw_6555 | 532 pp | 23 users | 26 words | Song of Myself
-#290 | idnthwg_2647 | 530 pp | 10 users | 11 words | War and Peace
-#291 | ftttabt_3352 | 530 pp | 15 users | 10 words | The Gospel in All Lands
-#292 | dwycwwy_0913 | 530 pp | 17 users | 10 words | An Autobiography
-#293 | ysomawg_0809 | 529 pp | 11 users | 13 words | The Game
-#294 | trfteut_0368 | 529 pp | 25 users | 73 words | The Fellowship of the Ring
-#295 | ttgoliw_8190 | 527 pp | 34 users | 30 words | The Rip
-#296 | tbcdmto_0866 | 526 pp | 12 users | 23 words | Artificial Laughter
-#297 | iydhhwt_3820 | 524 pp | 16 users | 9 words | The Walking Dead
-#298 | iktykti_4079 | 523 pp | 18 users | 10 words | Civilization: Call to Power
-#299 | aatilic_5608 | 523 pp | 16 users | 35 words | The No-Nonsense Guide to International Development
-#300 | jbmhamf_2634 | 523 pp | 11 users | 137 words | Labyrinth
-#301 | iyodwyc_4110 | 522 pp | 13 users | 17 words | Kung Fu Panda
-#302 | yantsay_5026 | 521 pp | 11 users | 12 words | Blow the Man Down: A Romance of the Coast
-#303 | awccopi_7044 | 521 pp | 10 users | 86 words | Learning Python
-#304 | aktitfy_7498 | 521 pp | 27 users | 71 words | Scream 4
-#305 | i14bomp_4866 | 520 pp | 28 users | 22 words | Controlling the curculis, brown rot and scab in the peach belt of Georgia
-#306 | yhbnkwi_8249 | 519 pp | 10 users | 51 words | The Odyssey (translated by Samuel Butler)
-#307 | ymnybaa_9049 | 517 pp | 13 users | 30 words | The Legend of Zelda: Breath of the Wild
-#308 | yatsefs_7439 | 516 pp | 20 users | 10 words | Team Fortress 2
-#309 | ddosaia_9788 | 514 pp | 16 users | 95 words | Detecting Distributed Denial of Service Attacks: Methods, Tools and Future Directions
-#310 | ilttwha_4894 | 514 pp | 15 users | 20 words | The Alchemist
-#311 | hwpwoyw_2353 | 513 pp | 15 users | 89 words | Vers pour le portrait de M. Honoré Daumier (translated by William Aggeler)
-#312 | amtoira_1682 | 512 pp | 10 users | 139 words | Electronic Devices (Conventional Current Version), 10th edition
-#313 | iiiftso_5112 | 510 pp | 13 users | 16 words | Sekiro: Shadows Die Twice
-#314 | abtgogc_0761 | 510 pp | 11 users | 15 words | The Story of the Typewriter
-#315 | wtalawl_6335 | 508 pp | 11 users | 11 words | Days In The East
-#316 | lhsrvae_9246 | 508 pp | 22 users | 247 words | The Complete Lojban Language: Lojban Reference Grammar
-#317 | wwtbwod_8669 | 507 pp | 11 users | 9 words | Xenoflux
-#318 | ydkwtaa_4016 | 507 pp | 14 users | 12 words | Dress Her in Indigo
-#319 | nycdbyc_9634 | 502 pp | 12 users | 13 words | All You Need Is Love
-#320 | aymamfy_7132 | 502 pp | 10 users | 9 words | You've Got A Friend In Me
-#321 | tmotsii_3446 | 498 pp | 10 users | 29 words | Breaking Bad
-#322 | itifcsl_3304 | 489 pp | 11 users | 108 words | Programming Challenges. The Programming Contest Training Manual
-#323 | wwhiray_4299 | 486 pp | 11 users | 10 words | The Walking Dead
-#324 | syartca_6794 | 474 pp | 10 users | 33 words | Homestuck
-#325 | sldiawf_9272 | 473 pp | 17 users | 14 words | Last Caress
-#326 | mtwpihi_6663 | 472 pp | 10 users | 19 words | lied to my face
-#327 | nhmuitc_1512 | 470 pp | 10 users | 16 words | Arcane
-#328 | aimysmt_9011 | 466 pp | 11 users | 11 words | Good Goodbye
-#329 | ea2sft5_9753 | 462 pp | 11 users | 13 words | Resident Evil Requiem
-#330 | tc3addt_0076 | 462 pp | 11 users | 62 words | Vim documentation
-#331 | twhmpam_6682 | 461 pp | 10 users | 10 words | Positions: East Asia Cultures Critique · Volume 12, Issue 2
-#332 | ihcmcop_8657 | 452 pp | 12 users | 32 words | Journal of Homoeopathics. Volume III
-#333 | syhfmnh_5473 | 448 pp | 15 users | 31 words | The Lion King
-#334 | 1lhrbil_4308 | 445 pp | 13 users | 33 words | Genera Plantarum Secundum Ordines Naturales Disposita
-#335 | wiiptpk_4263 | 434 pp | 12 users | 67 words | Elementary Cryptanalysis
-#336 | hhghghh_4739 | 424 pp | 10 users | 28 words | The Hitchhiker's Guide to the Galaxy
+#1 | woibtra_3518 | 998 pp | 11 users | 1168 words | On What Matters: Volume One
+#2 | iwaobet_7236 | 937 pp | 15 users | 715 words | The Use of Knowledge in Society
+#3 | awhtgua_2229 | 927 pp | 11 users | 941 words | Dracula
+#4 | iiifttm_0950 | 915 pp | 13 users | 834 words | The Use of Knowledge in Society
+#5 | tpolutr_1808 | 915 pp | 11 users | 1156 words | Economics in One Lesson
+#6 | 7nrsady_7439 | 905 pp | 18 users | 602 words | Meditations
+#7 | baoasts_0469 | 904 pp | 33 users | 319 words | In Search of Lost Time
+#8 | tcnbaot_6850 | 901 pp | 15 users | 749 words | Persuasion
+#9 | tcdtmom_0978 | 897 pp | 11 users | 272 words | The Voyage of the Beagle
+#10 | mndwhmb_1423 | 892 pp | 20 users | 525 words | Meditations
+#11 | mhniohb_8730 | 876 pp | 14 users | 258 words | The Street of Crocodiles
+#12 | iawtttm_1702 | 865 pp | 12 users | 894 words | On the Duty of Civil Disobedience
+#13 | smwhbwa_7187 | 863 pp | 10 users | 514 words | The Voyage of the Beagle
+#14 | trcotpp_4683 | 860 pp | 14 users | 623 words | Persuasion
+#15 | lmpbmbg_2516 | 859 pp | 13 users | 1261 words | Against Politics: On Government, Anarchy and Order
+#16 | itswtpm_5731 | 858 pp | 17 users | 359 words | On the Duty of Civil Disobedience
+#17 | aibtdnt_8918 | 857 pp | 11 users | 549 words | A Confession
+#18 | twndntw_7078 | 855 pp | 23 users | 541 words | Meditations
+#19 | pditamh_6966 | 855 pp | 11 users | 416 words | HVAC Fundamentals: Third Edition
+#20 | tlocacw_4476 | 851 pp | 15 users | 431 words | Economics in One Lesson
+#21 | soscesw_1879 | 849 pp | 29 users | 242 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#22 | spmttit_7999 | 848 pp | 21 users | 257 words | Das Kapital
+#23 | bearteo_3886 | 847 pp | 15 users | 1413 words | Getting Libertarianism Right
+#24 | sywuoda_0150 | 844 pp | 53 users | 731 words | Teach The Short Words First
+#25 | arhtvbh_0264 | 844 pp | 10 users | 415 words | A Confession
+#26 | lhssftm_2113 | 843 pp | 10 users | 704 words | Birnam Wood
+#27 | nosatbd_0091 | 842 pp | 10 users | 251 words | Fifty Years in Wall Street
+#28 | iaphnih_4477 | 841 pp | 20 users | 1064 words | The Myth of the Rational Voter: Why Democracies Choose Bad Policies
+#29 | rakwwba_9664 | 840 pp | 14 users | 1548 words | Griffin Blade and the Bronze Finger
+#30 | tmwmiht_2642 | 838 pp | 11 users | 256 words | Wuthering Waves
+#31 | witpwwt_6225 | 837 pp | 10 users | 530 words | The Use of Knowledge in Society
+#32 | yftgssw_4276 | 837 pp | 20 users | 205 words | Final Sentence
+#33 | ttlstng_0387 | 836 pp | 15 users | 1714 words | The Holy Bible
+#34 | wrdtwpf_0781 | 834 pp | 14 users | 137 words | Birds Every Child Should Know
+#35 | bisysay_7969 | 834 pp | 13 users | 316 words | Full Moon
+#36 | iwatpot_7160 | 832 pp | 27 users | 788 words | The Golden Bough
+#37 | wcdtpad_2079 | 831 pp | 22 users | 333 words | Oliver Twist
+#38 | btcalpw_1323 | 830 pp | 10 users | 575 words | A Confederacy of Dunces
+#39 | twwoatw_6916 | 828 pp | 25 users | 699 words | The Things They Carried
+#40 | oahcotb_9236 | 828 pp | 10 users | 768 words | Teach The Short Words First
+#41 | ioshvmw_8475 | 825 pp | 10 users | 306 words | A Light in the Woods (Book One: Hidden Hollow)
+#42 | ntmkhwe_3325 | 825 pp | 11 users | 1628 words | The Holy Bible
+#43 | wthsfny_6098 | 825 pp | 20 users | 477 words | Birds Every Child Should Know
+#44 | iywsjln_0256 | 825 pp | 38 users | 450 words | Birds Every Child Should Know
+#45 | itasosq_5016 | 825 pp | 26 users | 521 words | Birds Every Child Should Know
+#46 | tlgosab_9868 | 824 pp | 10 users | 169 words | Birds Every Child Should Know
+#47 | tpaciab_7349 | 823 pp | 10 users | 148 words | Fifty Years in Wall Street
+#48 | wtbfrim_8826 | 823 pp | 26 users | 525 words | Bleak House
+#49 | wtcosos_5411 | 823 pp | 14 users | 262 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#50 | tlriaio_3331 | 823 pp | 13 users | 510 words | The Golden Bough
+#51 | butliru_7884 | 822 pp | 12 users | 333 words | Fifty Years in Wall Street
+#52 | watatcb_7994 | 822 pp | 24 users | 909 words | On What Matters: Volume One
+#53 | torystr_1449 | 821 pp | 51 users | 239 words | Americanah
+#54 | lmbwafr_0889 | 821 pp | 10 users | 1426 words | Getting Libertarianism Right
+#55 | wcutbiw_2278 | 821 pp | 12 users | 497 words | Economics in One Lesson
+#56 | tattiwr_4474 | 820 pp | 48 users | 387 words | Cognitive-Behavioral Treatment for Generalized Anxiety Disorder
+#57 | iutbabc_2573 | 819 pp | 12 users | 487 words | Breaking Bad
+#58 | ftffrae_0934 | 819 pp | 12 users | 229 words | The New Jim Crow: Mass Incarceration in the Age of Colorblindness
+#59 | twiasap_5496 | 819 pp | 19 users | 324 words | A Christmas Carol
+#60 | tqwotdh_0233 | 819 pp | 13 users | 1704 words | The Story of the Typewriter
+#61 | ihyvila_6070 | 818 pp | 12 users | 257 words | Like a Prayer
+#62 | itbgcth_6987 | 817 pp | 43 users | 2015 words | The Holy Bible
+#63 | awtcito_3032 | 816 pp | 47 users | 366 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#64 | sahctbd_2329 | 816 pp | 35 users | 218 words | The Call of the Wild
+#65 | tdmosit_4766 | 814 pp | 15 users | 1473 words | Human Action
+#66 | wtrquyn_3579 | 814 pp | 10 users | 139 words | Nausea
+#67 | bihsfoa_7614 | 813 pp | 40 users | 600 words | In Search of Lost Time
+#68 | cstaimf_7576 | 812 pp | 15 users | 223 words | Simone Weil: Late Philosophical Writings
+#69 | iaywtso_0125 | 811 pp | 19 users | 437 words | Birds Every Child Should Know
+#70 | ncwsitb_8238 | 811 pp | 11 users | 251 words | The Phenomenology of Spirit
+#71 | 1twib1i_2132 | 811 pp | 14 users | 308 words | Final Sentence
+#72 | igtcivc_1535 | 810 pp | 11 users | 1192 words | The Golden Bough
+#73 | iwasfla_6190 | 809 pp | 11 users | 212 words | A Christmas Carol
+#74 | ahpswea_2155 | 808 pp | 11 users | 242 words | The Voyage of the Beagle
+#75 | iinobht_2968 | 807 pp | 15 users | 1710 words | The Golden Bough
+#76 | taiyiih_6226 | 807 pp | 56 users | 280 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#77 | iangtss_7821 | 807 pp | 34 users | 578 words | The Council of Europe
+#78 | tisabtr_6526 | 806 pp | 55 users | 230 words | The Holy Bible
+#79 | itmtsom_5993 | 806 pp | 15 users | 1040 words | I Trawl the Megahertz
+#80 | tstfapc_9017 | 805 pp | 19 users | 441 words | Nature
+#81 | iiothii_4944 | 805 pp | 12 users | 664 words | Foods and Their Adulteration
+#82 | tmfacts_8256 | 803 pp | 13 users | 1464 words | Pursuit of the Truth
+#83 | lmtysyw_9642 | 803 pp | 10 users | 203 words | The Sun Also Rises
+#84 | akscoat_0878 | 802 pp | 22 users | 189 words | Google Patents
+#85 | bhnfite_6365 | 802 pp | 21 users | 209 words | The Portrait of Dorian Grey
+#86 | aponadn_0362 | 801 pp | 19 users | 294 words | Geography and Plays
+#87 | tacalbt_1615 | 801 pp | 38 users | 420 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#88 | tagctwk_1139 | 800 pp | 10 users | 247 words | Nature
+#89 | ttitedc_6344 | 800 pp | 11 users | 936 words | The Privatization of Roads and Highways: Human and Economic Factors
+#90 | oethhfa_3883 | 799 pp | 30 users | 839 words | The Golden Bough
+#91 | pwanlcr_4279 | 797 pp | 11 users | 217 words | Birds Every Child Should Know
+#92 | citfptt_9443 | 797 pp | 14 users | 1733 words | The Story of the Typewriter
+#93 | iwanwap_8203 | 797 pp | 11 users | 267 words | The Portrait of Dorian Grey
+#94 | alitbom_2973 | 797 pp | 15 users | 251 words | On the Duty of Civil Disobedience
+#95 | attseaa_1969 | 796 pp | 10 users | 196 words | Fifty Years in Wall Street
+#96 | wasttao_6730 | 796 pp | 31 users | 1675 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#97 | tnsiaar_6708 | 796 pp | 10 users | 167 words | The New Science of Narcissism: Understanding One of the Greatest Psychological Challenges of Our Time―and What You Can Do About It
+#98 | mpaohhi_0596 | 795 pp | 16 users | 108 words | Crime and Punishment
+#99 | tpotlir_2780 | 795 pp | 16 users | 160 words | Foods and Their Adulteration
+#100 | iattpgr_5551 | 795 pp | 12 users | 167 words | The Phenomenology of Spirit
+#101 | dllyadd_1401 | 795 pp | 19 users | 211 words | Watershed
+#102 | ytmywti_4371 | 794 pp | 11 users | 168 words | i lied on the test at the doctor's office
+#103 | tmittas_3402 | 794 pp | 12 users | 321 words | Simone Weil: Late Philosophical Writings
+#104 | tloaswe_6990 | 794 pp | 10 users | 362 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#105 | iatmppa_8389 | 794 pp | 17 users | 199 words | Nature
+#106 | lubwtsi_7344 | 794 pp | 37 users | 494 words | Economics in One Lesson
+#107 | taokbwe_1809 | 793 pp | 11 users | 479 words | Ultimate Typing Championship 2010
+#108 | twwttbw_3280 | 793 pp | 15 users | 276 words | Dracula
+#109 | anaomhr_5867 | 793 pp | 11 users | 239 words | In Search of Lost Time
+#110 | tsfcgur_7213 | 793 pp | 10 users | 1240 words | On What Matters: Volume One
+#111 | swafitb_6899 | 792 pp | 17 users | 153 words | A Christmas Carol
+#112 | tdhwwsa_5206 | 792 pp | 17 users | 185 words | Growth of the Soil
+#113 | tsombio_9020 | 792 pp | 65 users | 602 words | The Sport of Mountain Biking
+#114 | ianoyet_1696 | 792 pp | 64 users | 235 words | Index to Mathematical Problems 1975-1979
+#115 | tbsitsu_4222 | 792 pp | 20 users | 503 words | A Light in the Woods (Book One: Hidden Hollow)
+#116 | arstmhi_1820 | 791 pp | 16 users | 240 words | Battle Royale
+#117 | sitpwng_2955 | 791 pp | 28 users | 107 words | Magnifica humanitas
+#118 | bwrtbtt_1092 | 790 pp | 12 users | 269 words | I Have a Dream
+#119 | iiqdnat_4992 | 789 pp | 27 users | 167 words | Bleak House
+#120 | imyimts_2564 | 789 pp | 17 users | 220 words | A Thousand Splendid Suns
+#121 | iwitldo_9116 | 789 pp | 10 users | 192 words | The Adventures of Sherlock Holmes
+#122 | twhmtps_7697 | 788 pp | 13 users | 186 words | Colorless Tsukuru Tazaki and His Years of Pilgrimage
+#123 | sfsotlh_6944 | 787 pp | 10 users | 595 words | Fifty Years in Wall Street
+#124 | wihctoa_2849 | 787 pp | 15 users | 418 words | Birds Every Child Should Know
+#125 | fmuoewv_8631 | 785 pp | 25 users | 134 words | Physics: Understanding the Properties of Matter and Energy (The Study of Science)
+#126 | afbglao_2199 | 785 pp | 10 users | 243 words | Dubliners
+#127 | taakopw_9717 | 784 pp | 14 users | 228 words | How to Listen to Music, 7th ed.
+#128 | tiogdla_7777 | 784 pp | 27 users | 211 words | Glacial dispersal trains and ice streams on the Canadian Shield
+#129 | ifitsct_0950 | 784 pp | 19 users | 253 words | Bleak House
+#130 | fdtrooh_1072 | 784 pp | 13 users | 141 words | The Fellowship of the Ring
+#131 | diwarhm_1596 | 783 pp | 11 users | 405 words | Partial List of People to Bleach
+#132 | iwttdwy_3106 | 782 pp | 13 users | 460 words | All Too Well
+#133 | ibtdbtp_0688 | 782 pp | 12 users | 438 words | Economics in One Lesson
+#134 | aaotwbt_3396 | 782 pp | 40 users | 188 words | Dracula
+#135 | iiitflt_2949 | 781 pp | 10 users | 263 words | Birds Every Child Should Know
+#136 | iwcatte_5307 | 781 pp | 12 users | 1044 words | The Use of Knowledge in Society
+#137 | aycdfic_0905 | 781 pp | 14 users | 200 words | Into the Groove
+#138 | tthmisa_7948 | 780 pp | 42 users | 1641 words | The Story of the Typewriter
+#139 | wknteao_3560 | 780 pp | 39 users | 300 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#140 | twfdfah_8887 | 780 pp | 37 users | 194 words | The Arabian Nights Entertainments
+#141 | itcmhaw_0949 | 780 pp | 10 users | 208 words | Fifty Years in Wall Street
+#142 | bisotgl_4314 | 779 pp | 15 users | 126 words | The Call of the Wild
+#143 | ihmtrot_1706 | 779 pp | 13 users | 854 words | The Golden Bough
+#144 | tiowiwt_7696 | 779 pp | 29 users | 214 words | The Golden Bough
+#145 | aiabism_6210 | 779 pp | 26 users | 240 words | A Confession
+#146 | ihtofrf_1612 | 778 pp | 15 users | 242 words | No Children
+#147 | ykitsht_2476 | 778 pp | 20 users | 119 words | Why You Wanna Treat Me So Bad?
+#148 | pitsdns_0466 | 778 pp | 25 users | 180 words | The Fifth Season
+#149 | falthli_8332 | 778 pp | 27 users | 203 words | The Velveteen Rabbit
+#150 | ygtbcyg_9627 | 778 pp | 14 users | 408 words | Dogs
+#151 | ioslhsy_0509 | 778 pp | 12 users | 970 words | Teach The Short Words First
+#152 | wwlbwnp_5949 | 777 pp | 14 users | 417 words | Gitanjali
+#153 | iwstsst_2904 | 777 pp | 26 users | 184 words | Somebody
+#154 | tosblol_5879 | 777 pp | 11 users | 287 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#155 | asthruf_9998 | 776 pp | 12 users | 446 words | In Search of Lost Time
+#156 | octingl_8606 | 776 pp | 64 users | 172 words | Crime and Punishment
+#157 | mdfhopw_0789 | 776 pp | 17 users | 190 words | Peter Pan
+#158 | attasmt_6907 | 776 pp | 15 users | 428 words | In Search of Lost Time
+#159 | ianoyet_2051 | 776 pp | 77 users | 120 words | Index to Mathematical Problems 1975-1979
+#160 | tfbmftt_9696 | 775 pp | 14 users | 1171 words | Blindness
+#161 | itrttwt_0547 | 775 pp | 97 users | 240 words | With Two Shorter Stories
+#162 | atakloa_0441 | 774 pp | 28 users | 1864 words | Bee Movie
+#163 | 1ycllrn_5797 | 774 pp | 14 users | 495 words | Meditations
+#164 | isctdwo_7663 | 774 pp | 16 users | 473 words | Ultimate Typing Championship 2020
+#165 | isietis_5842 | 774 pp | 11 users | 269 words | Notes from Underground
+#166 | watwrol_4564 | 774 pp | 30 users | 154 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#167 | tgawilg_2060 | 773 pp | 22 users | 508 words | The Things They Carried
+#168 | sywuoda_2248 | 773 pp | 26 users | 329 words | Teach The Short Words First
+#169 | atolitm_3606 | 773 pp | 11 users | 201 words | NEW MAGIC WAND
+#170 | whnsyte_3713 | 773 pp | 13 users | 190 words | The Complete Herbal
+#171 | atslith_1409 | 772 pp | 14 users | 210 words | Using the Swadesh list for creating a simple common taxonomy
+#172 | aswhbsp_6728 | 772 pp | 18 users | 378 words | Fifty Years in Wall Street
+#173 | wdtfoiy_7823 | 772 pp | 14 users | 371 words | Birds Every Child Should Know
+#174 | dprcfam_7120 | 772 pp | 16 users | 241 words | Growth of the Soil
+#175 | oatamip_7307 | 772 pp | 14 users | 198 words | How to Listen to Music, 7th ed.
+#176 | trojcwg_3202 | 772 pp | 13 users | 268 words | The Holy Bible
+#177 | tqhsawi_1690 | 772 pp | 11 users | 173 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#178 | fgbifth_5902 | 770 pp | 15 users | 197 words | Growth of the Soil
+#179 | imwtwoa_7634 | 770 pp | 11 users | 237 words | Ratatouille
+#180 | iirtlot_0650 | 770 pp | 12 users | 189 words | Nature
+#181 | utmaeaf_6861 | 770 pp | 15 users | 176 words | Battle Royale
+#182 | tgtotbs_5594 | 770 pp | 12 users | 211 words | Birds Every Child Should Know
+#183 | hdykwsi_9550 | 770 pp | 10 users | 162 words | White Noise
+#184 | iwalset_8013 | 770 pp | 22 users | 140 words | Frankenstein
+#185 | asmhiac_9053 | 769 pp | 15 users | 366 words | In Search of Lost Time
+#186 | noipatl_3876 | 769 pp | 10 users | 176 words | Fifty Years in Wall Street
+#187 | mhcaiaf_9705 | 769 pp | 10 users | 176 words | Rebecca
+#188 | iwanstw_0598 | 769 pp | 22 users | 1858 words | Pursuit of the Truth
+#189 | iwawawt_6992 | 768 pp | 13 users | 238 words | The Adventures of Sherlock Holmes
+#190 | iaptctt_7803 | 768 pp | 31 users | 674 words | "Ich bin ein Berliner"
+#191 | wcsabih_5346 | 768 pp | 24 users | 220 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#192 | amrtror_2677 | 768 pp | 15 users | 229 words | On the Duty of Civil Disobedience
+#193 | aouktsi_0371 | 767 pp | 12 users | 146 words | Simone Weil: Late Philosophical Writings
+#194 | hdhahbf_6620 | 767 pp | 22 users | 367 words | Birds Every Child Should Know
+#195 | ihwycyf_1384 | 767 pp | 68 users | 378 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#196 | liadfis_9706 | 767 pp | 17 users | 339 words | Heroes of Our Time
+#197 | clcajca_9716 | 767 pp | 36 users | 132 words | Trainspotting
+#198 | iwbswbn_6600 | 767 pp | 20 users | 180 words | The Call of the Wild
+#199 | dyktdls_6501 | 767 pp | 43 users | 184 words | did you know that dvorak
+#200 | bwwpsga_7143 | 766 pp | 16 users | 288 words | How to Listen to Music, 7th ed.
+#201 | bnsuarf_1429 | 765 pp | 13 users | 261 words | The Story of Mankind
+#202 | attidat_2779 | 765 pp | 29 users | 277 words | Geography and Plays
+#203 | 1aftvos_8138 | 765 pp | 10 users | 174 words | Beyond Good and Evil
+#204 | tadbths_2167 | 765 pp | 10 users | 287 words | Dracula
+#205 | itsltto_8577 | 765 pp | 31 users | 168 words | Meditations
+#206 | mttotte_2918 | 764 pp | 18 users | 159 words | Annual Budget Message to the Congress
+#207 | hwaflmo_7097 | 764 pp | 11 users | 171 words | Deltarune
+#208 | iwcthtt_1280 | 764 pp | 14 users | 179 words | The Portrait of Dorian Grey
+#209 | ntitait_6826 | 764 pp | 32 users | 191 words | Botchan
+#210 | iwahttd_0617 | 764 pp | 11 users | 277 words | Oliver Twist
+#211 | tsotsin_0498 | 764 pp | 20 users | 245 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#212 | otwacfb_8898 | 763 pp | 30 users | 125 words | Genshin Impact
+#213 | lwovsim_1934 | 763 pp | 11 users | 1570 words | American Popular Music: A Multicultural History
+#214 | aviasog_4842 | 763 pp | 16 users | 194 words | On the Duty of Civil Disobedience
+#215 | bihnhia_2994 | 763 pp | 10 users | 348 words | Dubliners
+#216 | yitroas_9217 | 763 pp | 13 users | 163 words | How to Listen to Music, 7th ed.
+#217 | tfmstaw_8552 | 763 pp | 10 users | 179 words | Nature
+#218 | ttvosaf_2134 | 762 pp | 16 users | 143 words | Computer Organization and Architecture - 11e
+#219 | mlctasi_7673 | 762 pp | 38 users | 199 words | A Confession
+#220 | ottotps_2095 | 762 pp | 11 users | 218 words | Peter Pan
+#221 | bitebpw_0347 | 762 pp | 15 users | 106 words | The Call of the Wild
+#222 | ootmisi_4636 | 761 pp | 10 users | 328 words | Foods and Their Adulteration
+#223 | saiiict_6034 | 761 pp | 13 users | 783 words | Running IPv6
+#224 | mwatpiw_2519 | 761 pp | 12 users | 277 words | On the Duty of Civil Disobedience
+#225 | tscwpot_2419 | 761 pp | 12 users | 260 words | Middlemarch
+#226 | ailtltp_7492 | 761 pp | 27 users | 179 words | A Confession
+#227 | tiosaww_2782 | 761 pp | 43 users | 141 words | Leviathan
+#228 | mdcwadf_2883 | 760 pp | 18 users | 634 words | A Letter to Ciss
+#229 | fitojtd_5245 | 760 pp | 21 users | 35 words | Spray-residue Removal from Apples and Other Fruits
+#230 | peimuot_0583 | 760 pp | 15 users | 163 words | AP Environmental Science Prep, 18th Edition
+#231 | iqltolr_3276 | 759 pp | 46 users | 34 words | Gitanjali
+#232 | imlnhmi_0518 | 759 pp | 32 users | 195 words | Bleak House
+#233 | mwcfsdn_5306 | 759 pp | 25 users | 184 words | Increasing Personal Efficiency
+#234 | ylfcbwc_7053 | 759 pp | 10 users | 207 words | Apocalypse
+#235 | ymbootp_6518 | 759 pp | 22 users | 436 words | Getting Recruited Isn't the Only Way to Get a Sports Scholarship
+#236 | tvolotp_5583 | 758 pp | 15 users | 153 words | A Confession
+#237 | twnvgct_9869 | 758 pp | 14 users | 195 words | Oliver Twist
+#238 | ptbwtet_0858 | 758 pp | 14 users | 359 words | The Seven Keys to BETTER FASTER TYPING
+#239 | hyltatd_0008 | 758 pp | 10 users | 162 words | Fallout: New Vegas
+#240 | lunptaf_4129 | 758 pp | 14 users | 600 words | Ethics
+#241 | tvilcsf_8557 | 758 pp | 10 users | 775 words | Money, Bank Credit, and Economic Cycles
+#242 | hwcattb_0247 | 758 pp | 18 users | 156 words | The Portrait of Dorian Grey
+#243 | f3oapia_3566 | 757 pp | 23 users | 145 words | Index to Mathematical Problems 1975-1979
+#244 | atbatti_0101 | 757 pp | 115 users | 95 words | With Two Shorter Stories
+#245 | b2isltw_2874 | 757 pp | 10 users | 236 words | Nerds per Minute: A History of Competitive Typing
+#246 | rnmhacw_0778 | 757 pp | 24 users | 288 words | Running From The Scene
+#247 | atpocab_9705 | 757 pp | 17 users | 128 words | The Origin of Consciousness in the Breakdown of the Bicameral Mind
+#248 | ttpcoiw_5066 | 757 pp | 16 users | 217 words | A Room With A View
+#249 | hctcawd_3529 | 757 pp | 24 users | 31 words | Infinite Jest
+#250 | iatparo_2752 | 757 pp | 13 users | 1568 words | Getting Libertarianism Right
+#251 | jativtc_5088 | 756 pp | 15 users | 167 words | Das Kapital
+#252 | eifeffe_6864 | 756 pp | 46 users | 115 words | Final Sentence
+#253 | emtcwyl_2350 | 756 pp | 16 users | 116 words | Final Sentence
+#254 | wwysltt_3208 | 756 pp | 11 users | 259 words | Poster Girl
+#255 | tiwnrae_5343 | 755 pp | 20 users | 148 words | Cosmos
+#256 | hragdas_3987 | 755 pp | 10 users | 112 words | Crime and Punishment
+#257 | kivtpot_4092 | 755 pp | 20 users | 180 words | Foods and Their Adulteration
+#258 | aastdwo_3772 | 755 pp | 14 users | 156 words | Physics (Hackett Publishing)
+#259 | oblthit_5527 | 755 pp | 16 users | 219 words | Oliver Twist
+#260 | wmlatps_9729 | 755 pp | 11 users | 998 words | The Use of Knowledge in Society
+#261 | atasyaa_2401 | 754 pp | 23 users | 38 words | Sinner
+#262 | itatwsb_5397 | 754 pp | 13 users | 251 words | Dracula
+#263 | aocawss_5786 | 754 pp | 12 users | 174 words | Peter Pan
+#264 | hcmdbbw_5148 | 754 pp | 13 users | 217 words | bad
+#265 | btooawt_9347 | 754 pp | 14 users | 149 words | Nature
+#266 | tfawpmw_6187 | 754 pp | 16 users | 159 words | Beyond the Milky Way
+#267 | ciatthu_6542 | 753 pp | 20 users | 161 words | Thomas' Calculus
+#268 | imrhict_6191 | 753 pp | 10 users | 253 words | Fifty Years in Wall Street
+#269 | hwbhktb_7364 | 753 pp | 12 users | 213 words | The Call of the Wild
+#270 | gfitfor_8093 | 753 pp | 20 users | 155 words | Half-Life
+#271 | btlsagt_2483 | 753 pp | 11 users | 535 words | Before the Law
+#272 | ouatitm_8668 | 753 pp | 21 users | 210 words | My Little Pony: Friendship is Magic
+#273 | hbtsoan_9532 | 753 pp | 14 users | 162 words | The Call of the Wild
+#274 | wkamaer_8928 | 752 pp | 10 users | 25 words | The Kabbalah Unveiled Enriched Edition. Translations and Commentaries of the Books of Zohar
+#275 | siifbts_8489 | 752 pp | 14 users | 163 words | Birds Every Child Should Know
+#276 | alacdrh_2858 | 752 pp | 10 users | 277 words | The Adventures of Sherlock Holmes
+#277 | wwbitha_6639 | 752 pp | 14 users | 224 words | Bleak House
+#278 | saiiict_0786 | 752 pp | 11 users | 246 words | Running IPv6
+#279 | ftasrts_0676 | 751 pp | 19 users | 206 words | On the Revolution of Heavenly Spheres
+#280 | faltiwg_2517 | 751 pp | 16 users | 246 words | In Search of Lost Time
+#281 | iwtgost_2779 | 751 pp | 28 users | 147 words | Rebecca
+#282 | anteina_3315 | 750 pp | 20 users | 241 words | My Way
+#283 | oswtotb_1370 | 750 pp | 30 users | 194 words | Peter Pan
+#284 | tcptltm_2819 | 750 pp | 10 users | 166 words | How to Listen to Music, 7th ed.
+#285 | wsshtst_8386 | 750 pp | 12 users | 153 words | Pride and Prejudice
+#286 | tsocwcg_1041 | 750 pp | 12 users | 247 words | The Phenomenology of Spirit
+#287 | sthmdih_4867 | 750 pp | 13 users | 171 words | A Christmas Carol
+#288 | btcatpo_6468 | 749 pp | 18 users | 150 words | What Can a Body Do?: How We Meet the Built World
+#289 | bicwtkb_7193 | 749 pp | 17 users | 227 words | Think About Things
+#290 | wdhwsnf_1326 | 749 pp | 17 users | 32 words | Nerds per Minute: A History of Competitive Typing
+#291 | mbodsos_8098 | 748 pp | 12 users | 145 words | Beyond Naturalness: Rethinking Park and Wilderness Stewardship in an Era of Rapid Change
+#292 | aossaot_7704 | 748 pp | 10 users | 169 words | Simple Sabotage Field Manual
+#293 | bsiaero_9695 | 748 pp | 40 users | 164 words | The ecological and evolutionary dynamics of inselbergs
+#294 | ihbtotp_0364 | 747 pp | 22 users | 198 words | Persuasion
+#295 | wiltbak_0756 | 747 pp | 11 users | 147 words | Secrets of Modern Chess Strategy: Advances since Nimzowitsch
+#296 | tutattq_2169 | 747 pp | 29 users | 226 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#297 | notttwa_6402 | 747 pp | 25 users | 104 words | Rattlin' Bog
+#298 | aiekins_2856 | 747 pp | 11 users | 285 words | Enter the Woods
+#299 | iwittcf_4232 | 747 pp | 18 users | 186 words | The Call of the Wild
+#300 | triwmsp_2533 | 747 pp | 10 users | 157 words | Oliver Twist
+#301 | tstotow_0322 | 746 pp | 14 users | 215 words | The Call of the Wild
+#302 | tteitos_9108 | 746 pp | 13 users | 157 words | A Confession
+#303 | piwwieb_3453 | 746 pp | 11 users | 115 words | Brazil and the United States
+#304 | garsbrg_4910 | 746 pp | 10 users | 76 words | Computer Security: A Hands-on Approach 3e
+#305 | boatciw_2918 | 746 pp | 13 users | 222 words | Das Kapital
+#306 | mtphiin_2396 | 745 pp | 26 users | 245 words | The Story of Mankind
+#307 | wihwimd_8789 | 745 pp | 20 users | 197 words | Dracula
+#308 | atlfedn_2600 | 745 pp | 22 users | 179 words | The Fifth Season
+#309 | oorhfoo_7909 | 745 pp | 19 users | 198 words | The Portrait of Dorian Grey
+#310 | sgoohta_5273 | 745 pp | 10 users | 201 words | Dubliners
+#311 | tsamayb_4959 | 745 pp | 12 users | 554 words | I Wish That I Could Fall
+#312 | esflaaw_8360 | 745 pp | 21 users | 171 words | Rebecca
+#313 | gstssoa_6149 | 745 pp | 11 users | 200 words | A Mountain to the North, A Lake to The South, Paths to the West, A River to the East
+#314 | ibtltal_4116 | 745 pp | 15 users | 206 words | Psych
+#315 | tofstoh_8660 | 745 pp | 71 users | 40 words | With Two Shorter Stories
+#316 | alh4std_1608 | 744 pp | 14 users | 126 words | Genshin Impact
+#317 | athcfof_8334 | 744 pp | 12 users | 143 words | The Dark Forest
+#318 | tbtstcf_8561 | 744 pp | 14 users | 175 words | A Room With A View
+#319 | twcafot_1640 | 744 pp | 18 users | 144 words | Nature
+#320 | lasdftw_8748 | 744 pp | 11 users | 192 words | In Search of Lost Time
+#321 | igfwaap_1020 | 744 pp | 17 users | 176 words | Oliver Twist
+#322 | tsbitfm_8583 | 744 pp | 55 users | 210 words | Nerds per Minute: A History of Competitive Typing
+#323 | wsidwmi_8565 | 744 pp | 17 users | 164 words | Hunger
+#324 | wiltwit_5960 | 743 pp | 11 users | 87 words | Something Tragic
+#325 | idkaali_0862 | 743 pp | 13 users | 11 words | Mourning Becomes Electra
+#326 | tstafmb_7046 | 743 pp | 55 users | 38 words | Higher
+#327 | twtftbh_3862 | 743 pp | 22 users | 229 words | The Call of the Wild
+#328 | ihbdswl_2220 | 743 pp | 11 users | 166 words | ULTRAKILL
+#329 | waholoh_7379 | 743 pp | 13 users | 82 words | Backrooms
+#330 | gytgytb_8608 | 742 pp | 40 users | 32 words | I Want
+#331 | fsasyao_2242 | 742 pp | 32 users | 277 words | Gettysburg Address
+#332 | itfpthi_0595 | 741 pp | 27 users | 823 words | Ethics
+#333 | biwpuwt_9790 | 741 pp | 14 users | 155 words | Frankenstein
+#334 | iswidio_6740 | 741 pp | 136 users | 181 words | With Two Shorter Stories
+#335 | iltalbm_4264 | 741 pp | 18 users | 147 words | On the Duty of Civil Disobedience
+#336 | fattspi_0179 | 741 pp | 24 users | 213 words | Spinoza's Short Treatise on God, Man, and his Well-Being
+#337 | laodsbt_4918 | 740 pp | 13 users | 238 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#338 | ftgpotw_4914 | 740 pp | 11 users | 91 words | The Woman in White
+#339 | caanpat_9257 | 740 pp | 47 users | 217 words | DSM-5
+#340 | tbwinbi_5520 | 740 pp | 30 users | 281 words | With Two Shorter Stories
+#341 | icbetts_4269 | 740 pp | 12 users | 154 words | Oliver Twist
+#342 | botstyh_9332 | 740 pp | 16 users | 1641 words | The Holy Bible (NRSVue)
+#343 | apmatet_9297 | 739 pp | 11 users | 152 words | Bleak House
+#344 | yhtuwel_4484 | 739 pp | 10 users | 287 words | How to be a Professional Gamer: An eSports Guide to League of Legends
+#345 | itwidkh_3375 | 739 pp | 17 users | 160 words | Peter Pan
+#346 | pfalfca_6518 | 739 pp | 18 users | 131 words | The French Chef Cookbook
+#347 | ajaiasu_7352 | 739 pp | 24 users | 53 words | Jacksonville
+#348 | nidwsam_9245 | 739 pp | 19 users | 33 words | South Park
+#349 | tcttfat_9502 | 739 pp | 25 users | 202 words | Growth of the Soil
+#350 | ittwmst_7153 | 739 pp | 15 users | 230 words | On the Duty of Civil Disobedience
+#351 | atpgitf_2671 | 738 pp | 12 users | 66 words | the cure
+#352 | tmhtawt_6441 | 738 pp | 36 users | 174 words | Peter Pan
+#353 | tsinano_2780 | 738 pp | 11 users | 242 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#354 | inwtsym_3033 | 738 pp | 17 users | 309 words | Three Lives
+#355 | cbatmic_9469 | 738 pp | 18 users | 286 words | &
+#356 | ikywyha_2245 | 738 pp | 15 users | 627 words | Revelation
+#357 | tiatumo_7379 | 737 pp | 11 users | 88 words | The Alchemist
+#358 | vsclakt_2931 | 737 pp | 24 users | 52 words | Infinite Jest
+#359 | istpymp_4190 | 737 pp | 17 users | 1541 words | Minecraft
+#360 | isttgoe_7616 | 737 pp | 18 users | 21 words | Come Clarity
+#361 | cflrtar_4249 | 737 pp | 10 users | 189 words | Money, Bank Credit, and Economic Cycles
+#362 | wtgisai_8239 | 737 pp | 22 users | 196 words | Dracula
+#363 | dhvllfl_4354 | 737 pp | 17 users | 155 words | Dan the Dancer
+#364 | beotpbh_9405 | 737 pp | 32 users | 194 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#365 | fowtnde_2057 | 737 pp | 14 users | 191 words | vivid/stasis
+#366 | iwkntwm_9937 | 736 pp | 14 users | 144 words | Frankenstein
+#367 | iktpwit_0575 | 736 pp | 14 users | 140 words | Killing Commendatore
+#368 | tcwesaq_8184 | 736 pp | 16 users | 181 words | Bleak House
+#369 | alhwbth_9240 | 736 pp | 17 users | 727 words | Stoner
+#370 | lwtpamb_9663 | 736 pp | 15 users | 186 words | Oliver Twist
+#371 | imalmsa_0568 | 736 pp | 69 users | 76 words | With Two Shorter Stories
+#372 | otisltd_6175 | 736 pp | 29 users | 163 words | Peter Pan
+#373 | btkocgt_1579 | 736 pp | 22 users | 159 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#374 | isoasam_1464 | 735 pp | 10 users | 228 words | Ready Player One
+#375 | bttensh_5726 | 735 pp | 19 users | 128 words | Moby Dick; Or, The Whale
+#376 | iwabsmo_3523 | 735 pp | 10 users | 268 words | Dubliners
+#377 | hdotqaw_6732 | 735 pp | 12 users | 987 words | Methodological Individualism
+#378 | iacicba_5480 | 735 pp | 23 users | 178 words | Conics: Books I-IV (Green Lion Press)
+#379 | tswoaaa_8262 | 735 pp | 32 users | 182 words | The Good Earth
+#380 | hhmamld_5515 | 735 pp | 13 users | 248 words | Bleak House
+#381 | ateofmt_4641 | 734 pp | 13 users | 120 words | The Count of Monte Cristo
+#382 | tfonwbt_0453 | 734 pp | 18 users | 104 words | This Earth of Mankind
+#383 | wwhylob_4949 | 734 pp | 20 users | 158 words | Battle Royale
+#384 | ndhohet_4963 | 734 pp | 21 users | 195 words | The Call of the Wild
+#385 | iywabpw_3852 | 734 pp | 21 users | 139 words | Minnesota Medicine, Volume 64
+#386 | iistbwa_9104 | 734 pp | 11 users | 166 words | How to Listen to Music, 7th ed.
+#387 | lbatyis_4333 | 734 pp | 15 users | 281 words | The Things They Carried
+#388 | itwlooc_8995 | 734 pp | 33 users | 180 words | Das Kapital
+#389 | tcshlit_7372 | 734 pp | 17 users | 195 words | HVAC Fundamentals: Third Edition
+#390 | mspuhbg_4991 | 733 pp | 10 users | 351 words | The Myth of Natural Monopoly
+#391 | lssshsa_6800 | 733 pp | 13 users | 187 words | The Adventures of Sherlock Holmes
+#392 | tmhbhmb_8112 | 733 pp | 19 users | 199 words | The Hypocrite
+#393 | ightptd_0110 | 733 pp | 16 users | 124 words | Again
+#394 | ihstsss_0983 | 733 pp | 32 users | 294 words | Mouthwashing
+#395 | tsotuss_9654 | 733 pp | 22 users | 346 words | The Constitution of the United States: A Transcription
+#396 | hfthwhw_8196 | 733 pp | 11 users | 200 words | The Adventures of Sherlock Holmes
+#397 | iafbkit_3369 | 733 pp | 12 users | 159 words | The Call of the Wild
+#398 | sldaawb_8564 | 732 pp | 19 users | 214 words | The Wonderful Wizard of Oz
+#399 | jwwnica_1642 | 732 pp | 17 users | 115 words | Northanger Abbey
+#400 | iwapttt_2522 | 732 pp | 10 users | 1586 words | Human Action
+#401 | tmhnswh_1584 | 732 pp | 13 users | 221 words | The Obscene Bird of Night
+#402 | astfaps_7379 | 732 pp | 12 users | 108 words | Etiquette
+#403 | anwncat_6561 | 732 pp | 11 users | 146 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#404 | clwaskn_2748 | 731 pp | 10 users | 366 words | Northanger Abbey
+#405 | mritatm_0616 | 731 pp | 12 users | 195 words | The Prometheus Prophecy
+#406 | olkhlww_9401 | 731 pp | 32 users | 35 words | August
+#407 | twarpws_3944 | 731 pp | 44 users | 218 words | Blue Prince
+#408 | itifysb_5183 | 731 pp | 41 users | 34 words | I Felt Your Shape
+#409 | eihbmft_4462 | 731 pp | 10 users | 252 words | Economics in One Lesson
+#410 | tbtitot_3247 | 731 pp | 34 users | 178 words | The Fellowship of the Ring
+#411 | amttwoc_2686 | 730 pp | 13 users | 60 words | FIFA World Cup Final 2022 Commentary
+#412 | iwabtio_2217 | 730 pp | 10 users | 180 words | Growth of the Soil
+#413 | amptcht_0236 | 730 pp | 14 users | 213 words | Nature
+#414 | ttpbfat_8975 | 730 pp | 17 users | 152 words | Genshin Impact
+#415 | baiiwtt_0425 | 730 pp | 12 users | 210 words | Bleak House
+#416 | shhonat_2248 | 730 pp | 10 users | 218 words | Sputnik Sweetheart
+#417 | iktnmhd_5892 | 730 pp | 51 users | 186 words | Re:Zero − Starting Life in Another World
+#418 | tistloo_4102 | 730 pp | 22 users | 950 words | The Holy Bible
+#419 | idaasaa_9469 | 730 pp | 28 users | 12 words | Bottom Of The Mountain
+#420 | iattabi_9835 | 730 pp | 20 users | 189 words | Maybe You Should Talk to Someone
+#421 | slasbot_3796 | 729 pp | 12 users | 162 words | Supernova
+#422 | hmpamwi_9298 | 729 pp | 30 users | 113 words | In Search of Lost Time
+#423 | tbdcoms_6952 | 729 pp | 13 users | 148 words | Oliver Twist
+#424 | ihtsoms_7203 | 729 pp | 14 users | 385 words | Wonderful Everyday Down the Rabbit Hole
+#425 | wtdbtna_5987 | 729 pp | 85 users | 45 words | Alice in Wonderland
+#426 | swaopwt_6527 | 729 pp | 48 users | 26 words | Homeopathy and Its Kindred Delusions
+#427 | yhasspi_9944 | 729 pp | 10 users | 185 words | Genshin Impact
+#428 | ftdowsl_6711 | 729 pp | 13 users | 88 words | Oliver Twist
+#429 | iosadwa_8190 | 728 pp | 17 users | 1056 words | Flowers: -Le volume sur automne-
+#430 | ynstcyn_3713 | 728 pp | 16 users | 24 words | The Amazing Digital Circus
+#431 | tpsieta_0793 | 728 pp | 17 users | 34 words | Gitanjali
+#432 | twawpdn_1815 | 728 pp | 14 users | 254 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#433 | tpeoicb_6752 | 728 pp | 13 users | 1457 words | The Economics and Ethics of Private Property
+#434 | tbhhicw_1992 | 728 pp | 23 users | 142 words | Fifty Years in Wall Street
+#435 | tbmaata_4875 | 728 pp | 22 users | 131 words | The Alchemist
+#436 | nohttuw_9911 | 728 pp | 58 users | 131 words | Wake up beauty: Creativity in the art of love
+#437 | iwagmat_8666 | 728 pp | 11 users | 109 words | United in Grief
+#438 | hsotdmh_4507 | 728 pp | 64 users | 127 words | Persuasion
+#439 | hsotcwt_3794 | 728 pp | 12 users | 228 words | No Country for Old Men
+#440 | itaodii_8615 | 728 pp | 11 users | 119 words | An Analysis of Transformations
+#441 | wasonft_3323 | 728 pp | 23 users | 166 words | Nature
+#442 | hqihabd_0216 | 727 pp | 11 users | 166 words | The Portrait of Dorian Grey
+#443 | ioatttu_5363 | 727 pp | 26 users | 123 words | Upside Down
+#444 | cidtraw_0467 | 727 pp | 10 users | 1857 words | Alice in Wonderland
+#445 | 1wywuit_4433 | 727 pp | 12 users | 382 words | Meditations
+#446 | tcpiasm_2148 | 727 pp | 22 users | 146 words | A Mathematician’s Lament
+#447 | itgmoct_2740 | 727 pp | 14 users | 208 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#448 | ogomnot_6164 | 726 pp | 17 users | 222 words | The Adventures of Sherlock Holmes
+#449 | atmlnso_4752 | 726 pp | 31 users | 63 words | True Love Leaves No Traces
+#450 | wshftmt_8801 | 726 pp | 10 users | 205 words | Fifty Years in Wall Street
+#451 | ysoyryl_0283 | 726 pp | 40 users | 25 words | The Walking Dead
+#452 | icuymct_3772 | 726 pp | 11 users | 142 words | Fifty Years in Wall Street
+#453 | lacihsi_3678 | 726 pp | 13 users | 56 words | What You Waiting For?
+#454 | wcehfbt_7707 | 725 pp | 14 users | 174 words | Birds Every Child Should Know
+#455 | footlol_7939 | 725 pp | 20 users | 146 words | A Room With A View
+#456 | nimptth_8199 | 725 pp | 30 users | 138 words | Frankenstein
+#457 | btdmwth_6261 | 725 pp | 10 users | 184 words | Middlemarch
+#458 | hieitfo_5890 | 725 pp | 10 users | 178 words | HVAC Fundamentals: Third Edition
+#459 | iintidn_7069 | 725 pp | 23 users | 138 words | Persuasion
+#460 | tfoaddn_8127 | 725 pp | 12 users | 248 words | Nausea
+#461 | hthotwd_5027 | 725 pp | 26 users | 144 words | Frankenstein
+#462 | bdnlibh_4912 | 725 pp | 14 users | 200 words | The Call of the Wild
+#463 | alcsoam_0863 | 725 pp | 24 users | 174 words | Final Sentence
+#464 | agrfste_8573 | 725 pp | 11 users | 89 words | Paradise Lost (trad. Chateaubriand)
+#465 | aicaton_2039 | 724 pp | 26 users | 199 words | The Grapes of Wrath
+#466 | titohid_8121 | 724 pp | 10 users | 373 words | Tangled
+#467 | hlthsit_6745 | 724 pp | 29 users | 135 words | Cities of the Plain
+#468 | aiandtm_7113 | 724 pp | 11 users | 265 words | Oliver Twist
+#469 | ctistiy_6053 | 724 pp | 12 users | 377 words | Freddy Fazbear's Pizzeria Simulator
+#470 | tiakost_5032 | 724 pp | 15 users | 208 words | Oliver Twist
+#471 | itytsby_1187 | 724 pp | 20 users | 202 words | Adversus Judaeos
+#472 | prpdctt_5323 | 724 pp | 51 users | 24 words | Arcane
+#473 | lhcuttf_4297 | 724 pp | 11 users | 107 words | Growth of the Soil
+#474 | ateimim_6229 | 724 pp | 17 users | 106 words | Chaos Space Marine
+#475 | yhiarot_0930 | 723 pp | 25 users | 204 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#476 | tmwnlta_9197 | 723 pp | 95 users | 180 words | Solipsist
+#477 | iwgtgsi_1708 | 723 pp | 10 users | 167 words | The Fountainhead
+#478 | tamwlow_6475 | 723 pp | 24 users | 184 words | An Autobiography
+#479 | idwyfid_7478 | 723 pp | 17 users | 34 words | Freedom
+#480 | atribds_0694 | 723 pp | 13 users | 235 words | The Book of Wonders: Gives Plain and Simple Answers to the Thousands of Everyday Questions
+#481 | mumtmti_0059 | 723 pp | 34 users | 219 words | Bleak House
+#482 | eeeeihi_1756 | 723 pp | 19 users | 144 words | Pokémon Mystery Dungeon: Explorers of Sky
+#483 | hbtwwwc_8115 | 723 pp | 20 users | 147 words | The Portrait of Dorian Grey
+#484 | itteicf_3990 | 722 pp | 33 users | 53 words | Off the Planet
+#485 | fotmias_1857 | 722 pp | 18 users | 137 words | Down and Out in Paris and London
+#486 | tfitmop_2081 | 722 pp | 28 users | 181 words | A Confession
+#487 | osblmsw_7422 | 722 pp | 12 users | 257 words | A Light in the Woods (Book One: Hidden Hollow)
+#488 | wohgiso_6548 | 722 pp | 24 users | 148 words | Growth of the Soil
+#489 | btwwcte_7337 | 722 pp | 14 users | 127 words | OMORI
+#490 | mrofmhh_9223 | 722 pp | 35 users | 100 words | Typewriting Behavior: Psychology Applied to Teaching and Learning Typewriting
+#491 | antwlbr_7190 | 722 pp | 20 users | 141 words | Growth of the Soil
+#492 | amihlhm_0620 | 722 pp | 39 users | 115 words | With Two Shorter Stories
+#493 | ootmemf_4916 | 721 pp | 19 users | 118 words | An Introduction to the Laplace Transform and the Z-Transform
+#494 | tvituas_6676 | 721 pp | 19 users | 209 words | Fifty Years in Wall Street
+#495 | hhmftwi_1849 | 721 pp | 10 users | 86 words | Criminal
+#496 | mnmsn1p_6206 | 721 pp | 11 users | 155 words | Battle Royale
+#497 | bawmoup_0948 | 721 pp | 61 users | 9 words | Crime and Punishment
+#498 | tnnluit_3907 | 721 pp | 11 users | 209 words | Rocket's Tail
+#499 | iiimwft_5599 | 721 pp | 12 users | 827 words | The Use of Knowledge in Society
+#500 | tmoorac_9694 | 721 pp | 19 users | 150 words | Fifty Years in Wall Street

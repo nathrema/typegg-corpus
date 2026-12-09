@@ -37,8 +37,8 @@ for item1 in users['users']:
     keyboard = item1['hardware']['keyboard']
     i += 1
 
-    if layout.lower() == "qwerty" or len(layout) == 0:
-        continue
+#    if layout.lower() == "qwerty" or len(layout) == 0:
+#        continue
     print(f'#{i} {user} {layout} {keyboard}')
 
     user_rank.append(user)
