@@ -2,51 +2,51 @@
 This list was created by compiling every English ranked quote completed by players in the top 1000 globally.
 PP was calculated using the median of PP earned.
 
-#1 | smtgntt_4661 | 659 pp | 29 users | Emily Brontë
-#2 | btmatgh_2932 | 654 pp | 25 users | The Pale King
-#3 | dmwtfsa_5046 | 644 pp | 29 users | Song Against Sex
-#4 | yhsehst_7094 | 642 pp | 30 users | McClure's Magazine
-#5 | awtcbwb_5037 | 632 pp | 26 users | Das Kapital
-#6 | twaateb_1418 | 626 pp | 26 users | Impact
-#7 | efbkhff_5187 | 626 pp | 29 users | Birds Every Child Should Know
-#8 | itnatlt_8943 | 623 pp | 34 users | Lonesome Dove: Dead Man's Walk
-#9 | tdktwkt_2868 | 622 pp | 31 users | TDK + this
-#10 | ymwatfh_4928 | 621 pp | 28 users | The Legend of Zelda: Majora's Mask
-#11 | otarwhs_0144 | 616 pp | 25 users | Peach Blossom Spring
-#12 | aibntta_6207 | 614 pp | 31 users | The Trial
-#13 | sbpaisb_8600 | 611 pp | 27 users | Furthest Thing
-#14 | itomdgo_8437 | 603 pp | 32 users | Bleak House
-#15 | btwiiut_9995 | 602 pp | 25 users | Ethics
-#16 | totgytd_1905 | 596 pp | 30 users | Thriller
-#17 | tsamtsw_8805 | 596 pp | 30 users | League of Legends: Realms of Runeterra
-#18 | fvsdstb_0415 | 595 pp | 28 users | The Up-To-Date Sandwich Book: 400 Ways to Make a Sandwich
-#19 | icgbtnu_6669 | 591 pp | 36 users | Misheard Lyrics
-#20 | gwpeiiw_6777 | 590 pp | 35 users | Oathbringer
-#21 | swthohw_2656 | 585 pp | 41 users | Pride and Prejudice
-#22 | tisayty_1244 | 583 pp | 30 users | Revolver
-#23 | igtwhba_2977 | 577 pp | 44 users | Middle School: Dog's Best Friend
-#24 | wgoctbm_0311 | 576 pp | 33 users | Face to Face
-#25 | rgafasa_3970 | 576 pp | 26 users | A Revolta de Atlas
-#26 | whsctbg_8532 | 575 pp | 40 users | The Holy Bible
-#27 | tuhotga_4337 | 574 pp | 26 users | ULTRAKILL
-#28 | detawro_6132 | 572 pp | 34 users | Untouched
-#29 | twtimlw_2021 | 571 pp | 31 users | The Things They Carried
-#30 | bafnbie_5490 | 569 pp | 30 users | The Bible (NKJV)
-#31 | wialewf_4612 | 569 pp | 29 users | Social Democracy: An Alternate History
-#32 | ycrmiwa_9643 | 568 pp | 32 users | The Shining
-#33 | rwywyys_3914 | 567 pp | 26 users | Shine On You Crazy Diamond
-#34 | 3swwmid_8603 | 566 pp | 26 users | Dracula
-#35 | eagwitc_6494 | 564 pp | 26 users | Eiko
-#36 | oaicima_4574 | 562 pp | 28 users | Tornado, A Report: Edmonton and Strathcona County, July 31st 1987
-#37 | lcadbsi_2555 | 560 pp | 25 users | Alison
-#38 | yssmcbt_2797 | 559 pp | 32 users | Nervous Young Inhumans
-#39 | acdwyti_4163 | 557 pp | 37 users | Practice of Computing Using Python
-#40 | atmtylm_1265 | 551 pp | 27 users | Swear It Again
-#41 | twaosui_3020 | 547 pp | 35 users | Shadow Slave
-#42 | alwhioo_8226 | 545 pp | 28 users | The Illest Villains
-#43 | mibasoa_2652 | 544 pp | 25 users | Cookery and Dining in Imperial Rome (translated by Joseph Dommers Vehling)
-#44 | onwamti_9606 | 535 pp | 25 users | The Venture Bros.
-#45 | trfteut_0368 | 529 pp | 25 users | The Fellowship of the Ring
-#46 | ttgoliw_8190 | 527 pp | 34 users | The Rip
-#47 | aktitfy_7498 | 521 pp | 27 users | Scream 4
-#48 | i14bomp_4866 | 520 pp | 28 users | Controlling the curculis, brown rot and scab in the peach belt of Georgia
+#1 | smtgntt_4661 | 659 pp | 29 users | 118 words | Emily Brontë
+#2 | btmatgh_2932 | 654 pp | 25 users | 174 words | The Pale King
+#3 | dmwtfsa_5046 | 644 pp | 29 users | 132 words | Song Against Sex
+#4 | yhsehst_7094 | 642 pp | 30 users | 292 words | McClure's Magazine
+#5 | awtcbwb_5037 | 632 pp | 26 users | 177 words | Das Kapital
+#6 | twaateb_1418 | 626 pp | 26 users | 110 words | Impact
+#7 | efbkhff_5187 | 626 pp | 29 users | 177 words | Birds Every Child Should Know
+#8 | itnatlt_8943 | 623 pp | 34 users | 159 words | Lonesome Dove: Dead Man's Walk
+#9 | tdktwkt_2868 | 622 pp | 31 users | 10 words | TDK + this
+#10 | ymwatfh_4928 | 621 pp | 28 users | 201 words | The Legend of Zelda: Majora's Mask
+#11 | otarwhs_0144 | 616 pp | 25 users | 113 words | Peach Blossom Spring
+#12 | aibntta_6207 | 614 pp | 31 users | 83 words | The Trial
+#13 | sbpaisb_8600 | 611 pp | 27 users | 113 words | Furthest Thing
+#14 | itomdgo_8437 | 603 pp | 32 users | 62 words | Bleak House
+#15 | btwiiut_9995 | 602 pp | 25 users | 123 words | Ethics
+#16 | totgytd_1905 | 596 pp | 30 users | 72 words | Thriller
+#17 | tsamtsw_8805 | 596 pp | 30 users | 109 words | League of Legends: Realms of Runeterra
+#18 | fvsdstb_0415 | 595 pp | 28 users | 45 words | The Up-To-Date Sandwich Book: 400 Ways to Make a Sandwich
+#19 | icgbtnu_6669 | 591 pp | 36 users | 57 words | Misheard Lyrics
+#20 | gwpeiiw_6777 | 590 pp | 35 users | 32 words | Oathbringer
+#21 | swthohw_2656 | 585 pp | 41 users | 34 words | Pride and Prejudice
+#22 | tisayty_1244 | 583 pp | 30 users | 8 words | Revolver
+#23 | igtwhba_2977 | 577 pp | 44 users | 38 words | Middle School: Dog's Best Friend
+#24 | wgoctbm_0311 | 576 pp | 33 users | 63 words | Face to Face
+#25 | rgafasa_3970 | 576 pp | 26 users | 84 words | A Revolta de Atlas
+#26 | whsctbg_8532 | 575 pp | 40 users | 28 words | The Holy Bible
+#27 | tuhotga_4337 | 574 pp | 26 users | 123 words | ULTRAKILL
+#28 | detawro_6132 | 572 pp | 34 users | 66 words | Untouched
+#29 | twtimlw_2021 | 571 pp | 31 users | 70 words | The Things They Carried
+#30 | bafnbie_5490 | 569 pp | 30 users | 38 words | The Bible (NKJV)
+#31 | wialewf_4612 | 569 pp | 29 users | 32 words | Social Democracy: An Alternate History
+#32 | ycrmiwa_9643 | 568 pp | 32 users | 35 words | The Shining
+#33 | rwywyys_3914 | 567 pp | 26 users | 208 words | Shine On You Crazy Diamond
+#34 | 3swwmid_8603 | 566 pp | 26 users | 94 words | Dracula
+#35 | eagwitc_6494 | 564 pp | 26 users | 99 words | Eiko
+#36 | oaicima_4574 | 562 pp | 28 users | 77 words | Tornado, A Report: Edmonton and Strathcona County, July 31st 1987
+#37 | lcadbsi_2555 | 560 pp | 25 users | 118 words | Alison
+#38 | yssmcbt_2797 | 559 pp | 32 users | 28 words | Nervous Young Inhumans
+#39 | acdwyti_4163 | 557 pp | 37 users | 38 words | Practice of Computing Using Python
+#40 | atmtylm_1265 | 551 pp | 27 users | 11 words | Swear It Again
+#41 | twaosui_3020 | 547 pp | 35 users | 54 words | Shadow Slave
+#42 | alwhioo_8226 | 545 pp | 28 users | 72 words | The Illest Villains
+#43 | mibasoa_2652 | 544 pp | 25 users | 78 words | Cookery and Dining in Imperial Rome (translated by Joseph Dommers Vehling)
+#44 | onwamti_9606 | 535 pp | 25 users | 46 words | The Venture Bros.
+#45 | trfteut_0368 | 529 pp | 25 users | 73 words | The Fellowship of the Ring
+#46 | ttgoliw_8190 | 527 pp | 34 users | 30 words | The Rip
+#47 | aktitfy_7498 | 521 pp | 27 users | 71 words | Scream 4
+#48 | i14bomp_4866 | 520 pp | 28 users | 22 words | Controlling the curculis, brown rot and scab in the peach belt of Georgia
