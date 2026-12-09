@@ -45,12 +45,13 @@ def read_easiest_quotes(min_users = 1, limit = 100):
     data1 = []
     for quoteId in data:
         values = data[quoteId]
+        words = len(quotes[quoteId]['text'].split()) - 1
 
         if len(values) < min_users:
             continue
 
         value = statistics.median(values)
-        data1.append({'id': quoteId, 'v': value, 'n': len(values)})
+        data1.append({'id': quoteId, 'v': value, 'n': len(values), 'w':words})
 
     best = sorted(data1, key=lambda x: x['v'], reverse=False)
     best = best[-limit:]
@@ -82,9 +83,10 @@ def print_easiest_quotes(data):
     for item in data:
         quoteId = item['id']
         value = item['v']
+        words = item['w']
         n = item['n']
         quote = quotes[quoteId]
-        output += f'#{i} | {quoteId} | {round(value)} pp | {n} users | {quote['source']['title']}\n'
+        output += f'#{i} | {quoteId} | {round(value)} pp | {n} users | {words} words | {quote['source']['title']}\n'
         i += 1
 
     return output
